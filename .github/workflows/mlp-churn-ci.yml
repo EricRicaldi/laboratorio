@@ -3,11 +3,19 @@ name: CI - MLP Churn
 
 on:
   push:
+    branches:
+      - LaboratoriosSI
     paths:
       - "mlp-churn-lab/**"
+      - ".github/workflows/mlp-churn-ci.yml"
+
   pull_request:
+    branches:
+      - LaboratoriosSI
     paths:
       - "mlp-churn-lab/**"
+      - ".github/workflows/mlp-churn-ci.yml"
+
   workflow_dispatch:
 
 jobs:
